@@ -2,7 +2,6 @@
 
 ## 5.1.5-29451016-18-Release
 
-------
 ###### [see what have changed](www.google.com)
 
 - Suspendisse non lorem pellentesque, ultrices nisi quis, feugiat dui.
@@ -24,7 +23,6 @@
 
 ## 5.1.2-d1a6c697-10-Release
 
-------
 ###### [see what have changed](www.google.com)
 
 - Suspendisse non lorem pellentesque, ultrices nisi quis, feugiat dui.
